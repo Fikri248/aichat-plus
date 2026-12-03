@@ -1,731 +1,688 @@
 <!DOCTYPE html>
-<html lang="id"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Langganan ChatGPT Plus Terbaru</title>
-<meta content="Upgrade ke ChatGPT Plus GPT-5.2 untuk bantu ngerjain tugas, skripsi, dan project kuliah." name="description"/>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<script>
-tailwind.config = {
-    theme: {
-        extend: {
-            colors: {
-                "accent": "#10a37f",
-                "accent-hover": "#0d8c6d",
-                "surface": "#f7f7f8",
-                "border": "#e5e5e5",
-                "tp": "#0d0d0d",
-                "ts": "#6e6e80",
-                "tt": "#acacbe",
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Langganan ChatGPT Plus</title>
+    <meta name="description" content="ChatGPT Plus untuk tugas, riset, dan coding. Lihat fitur, harga Rp80.000 per bulan, dan cara order." />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#000000",
+                        "primary-dark": "#262626",
+                        "background-light": "#ffffff",
+                        "background-subtle": "#fafafa",
+                        "background-dark": "#000000",
+                        "text-main": "#171717",
+                        "text-sub": "#737373",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'soft': '0 4px 6px -1px rgba(0, 0, 0, 0.02), 0 2px 4px -1px rgba(0, 0, 0, 0.02)',
+                        'glow': '0 0 15px rgba(0, 0, 0, 0.06)',
+                    }
+                },
             },
-            fontFamily: { "sans": ["Inter", "system-ui", "sans-serif"] },
-        },
-    },
-}
-</script>
-<style>
-body { font-family: 'Inter', system-ui, sans-serif; scroll-behavior: smooth; }
-.glass-nav { background: rgba(255,255,255,0.92); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px); }
-
-/* === PER-LETTER SHINE REVEAL === */
-@keyframes letter-shine-reveal {
-    0%   { opacity: 0; color: #0d0d0d; }
-    12%  { opacity: 1; color: #b0b0b0; }
-    24%  { opacity: 1; color: #0d0d0d; }
-    100% { opacity: 1; color: #0d0d0d; }
-}
-.shine-letter {
-    opacity: 0;
-    color: #0d0d0d;
-}
-
-/* === Model Label Text Cycling === */
-#modelLabel {
-    display: inline-block;
-    transition: opacity 0.4s cubic-bezier(0.2, 0, 0, 1),
-                transform 0.4s cubic-bezier(0.2, 0, 0, 1);
-}
-#modelLabel.slide-out {
-    opacity: 0;
-    transform: translateY(-6px);
-}
-#modelLabel.slide-in-ready {
-    opacity: 0;
-    transform: translateY(6px);
-    transition: none;
-}
-
-/* === Material You Badge === */
-@keyframes badge-pop {
-    0% { transform: scale(0.5); opacity: 0; }
-    60% { transform: scale(1.1); }
-    100% { transform: scale(1); opacity: 1; }
-}
-@keyframes badge-glow {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(16, 163, 127, 0.3); }
-    50% { box-shadow: 0 0 12px 4px rgba(16, 163, 127, 0.15); }
-}
-.m3-badge {
-    animation: badge-pop 0.5s cubic-bezier(0.2, 0, 0, 1) both, badge-glow 2.5s ease-in-out infinite;
-    animation-delay: 0.3s, 1s;
-}
-
-/* === Material You Animations === */
-@keyframes m3-fade-in { from { opacity: 0; } to { opacity: 1; } }
-@keyframes m3-scale-in { from { opacity: 0; transform: scale(0.92); } to { opacity: 1; transform: scale(1); } }
-
-.m3-fade-in { animation: m3-fade-in 0.4s cubic-bezier(0.2, 0, 0, 1) both; }
-.m3-scale-in { animation: m3-scale-in 0.5s cubic-bezier(0.2, 0, 0, 1) both; }
-
-.m3-ripple { position: relative; overflow: hidden; }
-.m3-ripple::after { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(0,0,0,0.06) 0%, transparent 60%); opacity: 0; transition: opacity 0.3s cubic-bezier(0.2, 0, 0, 1); }
-.m3-ripple:hover::after { opacity: 1; }
-
-.m3-card { transition: all 0.3s cubic-bezier(0.2, 0, 0, 1); }
-.m3-card:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(0,0,0,0.06); }
-
-.m3-btn { transition: all 0.2s cubic-bezier(0.2, 0, 0, 1); }
-.m3-btn:hover { transform: translateY(-1px); box-shadow: 0 2px 12px rgba(16, 163, 127, 0.3); }
-.m3-btn:active { transform: scale(0.98); }
-
-.m3-reveal { opacity: 0; transform: translateY(20px); transition: all 0.6s cubic-bezier(0.2, 0, 0, 1); }
-.m3-reveal.visible { opacity: 1; transform: translateY(0); }
-.m3-reveal-delay-1 { transition-delay: 0.1s; }
-.m3-reveal-delay-2 { transition-delay: 0.2s; }
-.m3-reveal-delay-3 { transition-delay: 0.3s; }
-.m3-reveal-delay-4 { transition-delay: 0.4s; }
-
-details[open] summary ~ * { animation: m3-fade-in 0.3s cubic-bezier(0.2, 0, 0, 1); }
-
-@keyframes dropdown-in { from { opacity: 0; transform: translateY(-4px) scale(0.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
-.dropdown-menu { animation: dropdown-in 0.2s cubic-bezier(0.2, 0, 0, 1); }
-</style>
-
-</head>
-<body class="bg-white text-tp antialiased">
-
-<!-- Header -->
-<header class="fixed top-0 w-full z-50 glass-nav border-b border-border">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="flex justify-between items-center h-14">
-<a href="#" class="flex items-center gap-2.5">
-<div class="w-7 h-7 rounded-full bg-accent flex items-center justify-center text-white">
-<span class="material-icons-round text-base">auto_awesome</span>
-</div>
-<span class="font-semibold text-base tracking-tight">ChatGPT <span class="text-ts font-normal">Plus</span></span>
-</a>
-<nav class="hidden md:flex items-center gap-6">
-<a class="text-[13px] text-ts hover:text-tp transition-colors duration-200" href="#features">Fitur</a>
-<a class="text-[13px] text-ts hover:text-tp transition-colors duration-200" href="#comparison">Perbandingan</a>
-<a class="text-[13px] text-ts hover:text-tp transition-colors duration-200" href="#pricing">Harga</a>
-<a class="text-[13px] text-ts hover:text-tp transition-colors duration-200" href="#faq">FAQ</a>
-<a class="text-[13px] text-ts hover:text-tp transition-colors duration-200" href="#terms">S&K</a>
-</nav>
-<div class="hidden md:flex">
-<a class="m3-btn bg-accent hover:bg-accent-hover text-white px-4 py-2 rounded-full text-[13px] font-medium" href="https://wa.me/6281234228779?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20GPT-5.2%20yang%2020K%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayarannya%3F" target="_blank">Dapatkan Plus</a>
-</div>
-<button id="mobileMenuBtn" class="md:hidden p-1.5 text-ts hover:text-tp transition-colors">
-<span class="material-icons-round text-xl">menu</span>
-</button>
-</div>
-</div>
-<div id="mobileMenu" class="md:hidden hidden border-t border-border">
-<nav class="px-4 py-3 space-y-1 bg-white dropdown-menu">
-<a class="block px-3 py-2.5 text-sm text-ts hover:text-tp hover:bg-surface rounded-lg transition-all duration-200" href="#features">Fitur</a>
-<a class="block px-3 py-2.5 text-sm text-ts hover:text-tp hover:bg-surface rounded-lg transition-all duration-200" href="#comparison">Perbandingan</a>
-<a class="block px-3 py-2.5 text-sm text-ts hover:text-tp hover:bg-surface rounded-lg transition-all duration-200" href="#pricing">Harga</a>
-<a class="block px-3 py-2.5 text-sm text-ts hover:text-tp hover:bg-surface rounded-lg transition-all duration-200" href="#faq">FAQ</a>
-<a class="block px-3 py-2.5 text-sm text-ts hover:text-tp hover:bg-surface rounded-lg transition-all duration-200" href="#terms">Syarat & Ketentuan</a>
-<a class="block mt-2 px-3 py-2.5 bg-accent hover:bg-accent-hover text-white text-center text-sm font-medium rounded-lg transition-colors" href="https://wa.me/6281234228779?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20GPT-5.2%20yang%2020K%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayarannya%3F" target="_blank">Dapatkan Plus</a>
-</nav>
-</div>
-</header>
-
-<script>
-const mobileMenuBtn = document.getElementById('mobileMenuBtn');
-const mobileMenu = document.getElementById('mobileMenu');
-const menuIcon = mobileMenuBtn.querySelector('.material-icons-round');
-mobileMenuBtn.addEventListener('click', () => {
-    mobileMenu.classList.toggle('hidden');
-    menuIcon.textContent = mobileMenu.classList.contains('hidden') ? 'menu' : 'close';
-});
-mobileMenu.querySelectorAll('a').forEach(link => {
-    link.addEventListener('click', () => { mobileMenu.classList.add('hidden'); menuIcon.textContent = 'menu'; });
-});
-document.addEventListener('click', (e) => {
-    if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) { mobileMenu.classList.add('hidden'); menuIcon.textContent = 'menu'; }
-});
-</script>
-
-<main class="pt-14">
-
-<!-- Hero -->
-<section class="relative pt-[57px] pb-16 lg:pb-24 overflow-hidden">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="grid lg:grid-cols-2 gap-14 items-center">
-<div class="text-center lg:text-left">
-<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-accent/20 bg-accent/5 text-accent text-xs font-medium tracking-wide mb-6">
-<span class="w-1.5 h-1.5 rounded-full bg-accent animate-pulse"></span>
-GPT-5.2 Last Update From OpenAI
-</div>
-
-<h1 id="hero-heading" class="text-4xl sm:text-5xl lg:text-[56px] font-bold tracking-tight leading-[1.1] mb-6 text-tp">
-AI Terpintar Buat Ngerjain Tugas & Skripsi
-</h1>
-
-<p class="text-lg text-ts leading-relaxed max-w-xl mx-auto lg:mx-0 mb-8">
-Kerjain tugas kuliah, riset skripsi, bikin presentasi, sampai coding project jadi lebih cepat. ChatGPT Plus versi terbaru dengan harga mahasiswa.
-</p>
-<div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start mb-8">
-<a class="m3-btn m3-ripple inline-flex justify-center items-center px-7 py-3.5 rounded-full bg-accent hover:bg-accent-hover text-white font-medium transition-colors" href="https://wa.me/6281234228779?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20GPT-5.2%20yang%2020K%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayarannya%3F" target="_blank">Beli Sekarang</a>
-<a class="m3-btn m3-ripple inline-flex justify-center items-center px-7 py-3.5 rounded-full border border-border text-ts font-medium hover:bg-surface transition-colors" href="#features">Lihat Fitur</a>
-</div>
-<div class="flex items-center justify-center lg:justify-start gap-3 text-sm text-tt">
-<div class="flex -space-x-2">
-<div class="w-7 h-7 rounded-full bg-gray-200 border-2 border-white bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBANPHDM5akBPtQ4BdwF-fFyTK4DmuAjywgUVcICNr54R_q1uVNE8vkp-4608QjAxtLHbt7bm15Woo1IzFna88cklKpuqYLlZUJtwdfCf--HFnL0kWRJhoRcuVBrLUcmm4jxLI26SZyI4yyI4rI7eRVfznqgBht4QB-SiwqQs7_IC4sTWjgtPk2avct2bktw9_SThxkINebTazcjEGBQGhXm6Wyc5ExfyeGIzswrfHrUInHZNhuruaD4wV9jKiUjQO089RgnPZ7UQkk');"></div>
-<div class="w-7 h-7 rounded-full bg-gray-200 border-2 border-white bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCEqcjfLS3kuZFooAk11yXkv-HxdoY8e6Xb9q-nyF82rj1iAwSlUvq_-h5_KJzeCvHgso0jNIEh2mWQMWRIroJPM45g7S-mpWwidIeq2almchFSFHazSw5rlEC7_nkO_TMM24DysOGwFbEN9oqzoiDpe70d0CYFC5rmw5v8ykzjioDABzB8g3yJdKDOxHJbjT2loc22n3nCP3lynztHcHzQvBodkC3r_QDkyn_yf7HXBZ8deY2pf8kQHcR0gsa-nXyzvhbSsmgtbMnG');"></div>
-<div class="w-7 h-7 rounded-full bg-gray-200 border-2 border-white bg-cover" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjWIzlRaFVRqKiZxckMz4RqiGTiHGwYnOPc8crLzlsHjPOiakLklZAlD5uCdUkxyok0XPrOSeDVjSW8uPn48MD3CfKInXDBvAC0NDKfhJmh_qdzhMtUHUoLcwJvt_4MKGQF79xIIsCzWSMTdu7o2YaWlOtTwOWyZqAfeI-TXKZnEeruO0BHgAWuxhiUNlodtlHR5iMHwMleWAjX4bKuOMLmJv2i77NjUZuh5h98_dqxnL7SQ7THotzquNprTnM7UWP826VSQBHBR5N');"></div>
-</div>
-<span>Dipercaya banyak mahasiswa</span>
-</div>
-</div>
-
-<!-- ChatGPT UI Mockup -->
-<div class="m3-scale-in relative" style="animation-delay:0.2s">
-<div class="w-full max-w-lg mx-auto bg-white rounded-2xl border border-border shadow-[0_2px_24px_rgba(0,0,0,0.06)] overflow-hidden">
-<div class="flex items-center justify-between px-5 py-3 border-b border-gray-100">
-<div class="relative" id="modelSelector">
-<button id="modelBtn" class="flex items-center gap-1.5 text-sm font-semibold text-tp hover:bg-surface px-2 py-1 rounded-lg transition-colors duration-200">
-<span id="modelLabel">ChatGPT 5.2</span>
-<span class="material-icons-round text-tt text-lg transition-transform duration-300" id="dropdownArrow">expand_more</span>
-</button>
-<div id="modelDropdown" class="hidden absolute top-full left-0 mt-1 w-56 bg-white rounded-xl border border-border shadow-lg py-2 z-10 dropdown-menu">
-<div class="px-3 py-1.5 text-[11px] font-semibold text-tt uppercase tracking-wider">GPT-5.2</div>
-<button data-model="auto" data-label="ChatGPT 5.2" class="model-option active w-full flex items-center justify-between px-3 py-2.5 hover:bg-surface transition-colors duration-150 rounded-lg">
-<div class="text-left">
-<div class="text-sm font-medium text-tp">Auto</div>
-<div class="text-[11px] text-tt">Decides how long to think</div>
-</div>
-<span class="model-check material-icons-round text-accent text-lg transition-opacity duration-200">check</span>
-</button>
-<button data-model="instant" data-label="ChatGPT 5.2 Instant" class="model-option w-full flex items-center justify-between px-3 py-2.5 hover:bg-surface transition-colors duration-150 rounded-lg">
-<div class="text-left">
-<div class="text-sm font-medium text-tp">Instant</div>
-<div class="text-[11px] text-tt">Answers right away</div>
-</div>
-<span class="model-check material-icons-round text-accent text-lg opacity-0 transition-opacity duration-200">check</span>
-</button>
-<button data-model="thinking" data-label="ChatGPT 5.2 Thinking" class="model-option w-full flex items-center justify-between px-3 py-2.5 hover:bg-surface transition-colors duration-150 rounded-lg">
-<div class="text-left">
-<div class="text-sm font-medium text-tp">Thinking</div>
-<div class="text-[11px] text-tt">Thinks longer for better answers</div>
-</div>
-<span class="model-check material-icons-round text-accent text-lg opacity-0 transition-opacity duration-200">check</span>
-</button>
-<div class="border-t border-gray-100 mt-1 pt-1">
-<button class="w-full flex items-center justify-between px-3 py-2.5 hover:bg-surface transition-colors duration-150 rounded-lg">
-<div class="text-sm font-medium text-tp">Legacy models</div>
-<span class="material-icons-round text-tt text-lg">chevron_right</span>
-</button>
-</div>
-</div>
-</div>
-</div>
-<div class="flex items-center justify-center py-24 px-6">
-<h2 class="text-2xl sm:text-3xl font-semibold text-tp tracking-tight text-center leading-snug m3-fade-in" style="animation-delay:0.5s">ChatGPT Plus Activated<br/><span class="text-accent">+ Turbo Mode</span></h2>
-</div>
-<div class="px-4 pb-4">
-<div class="flex items-center gap-3 bg-surface border border-border rounded-2xl px-4 py-3">
-<span class="material-icons-round text-tt text-xl">add</span>
-<span class="flex-1 text-sm text-tt">Ask anything</span>
-<span class="material-icons-round text-tt text-xl">mic</span>
-<div class="w-8 h-8 rounded-full bg-tp flex items-center justify-center">
-<span class="material-icons-round text-white text-base">graphic_eq</span>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Features -->
-<section class="py-20 bg-surface border-y border-border" id="features">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center max-w-2xl mx-auto mb-14 m3-reveal">
-<p class="text-accent text-sm font-medium mb-2">Fitur-fitur yang didapat</p>
-<h2 class="text-3xl font-bold tracking-tight mb-3">Kenapa Harus Pakai ChatGPT versi Plus?</h2>
-<p class="text-ts">Versi gratisan sering lemot dan dibatasi? Upgrade sekarang buat akses unlimited dengan fitur terlengkap.</p>
-</div>
-<div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-1 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">psychology</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Thinking Mode</h4>
-<p class="text-[13px] text-ts leading-relaxed">AI yang bisa mikir mendalam. Perfect buat analisis data, solve problem matematika, atau riset logis.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-2 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">rocket_launch</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Unlimited Chat</h4>
-<p class="text-[13px] text-ts leading-relaxed">Limit chat lebih banyak kayak gada habis-habisnya. Gak usah khawatir kehabisan token pas mepet deadline.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-3 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">palette</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">DALL-E 3 Latest</h4>
-<p class="text-[13px] text-ts leading-relaxed">Bikin gambar ilustrasi buat presentasi, infografis, atau visual project dengan kualitas profesional.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-4 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">upload_file</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Analisis File</h4>
-<p class="text-[13px] text-ts leading-relaxed">Upload PDF, Excel, atau dokumen lain buat dianalisis. Cocok buat ngolah data penelitian.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-1 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">manage_search</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Deep Research & Agent</h4>
-<p class="text-[13px] text-ts leading-relaxed">Agent AI yang bisa riset mendalam dan browse internet. Cocok buat cari literatur jurnal terbaru.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-2 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">memory</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Expanded Memory</h4>
-<p class="text-[13px] text-ts leading-relaxed">Context chat lebih luas dan memory lebih banyak. AI inget semua detail project kamu lebih lama bahkan yang jadul sekalipun.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-3 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">videocam</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Codex & Sora</h4>
-<p class="text-[13px] text-ts leading-relaxed">Akses Codex untuk bantu coding dengan cepat bahkan jadi agent online. Kombinasi Codex real-time dan Sora untuk generate video AI berkualitas tinggi.</p>
-</div>
-<div class="m3-card m3-ripple m3-reveal m3-reveal-delay-4 p-5 rounded-2xl bg-white border border-border hover:border-accent/30 cursor-default">
-<div class="w-10 h-10 rounded-xl bg-accent/10 text-accent flex items-center justify-center mb-3">
-<span class="material-icons-round text-xl">new_releases</span>
-</div>
-<h4 class="font-semibold text-sm mb-1.5">Early Access</h4>
-<p class="text-[13px] text-ts leading-relaxed">Dapetin akses duluan ke fitur-fitur baru dan beta features sebelum dirilis ke publik.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Who Is It For -->
-<section class="py-20">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-14 m3-reveal">
-<h2 class="text-3xl font-bold tracking-tight">Perfect Buat Siapa Aja</h2>
-</div>
-<div class="grid md:grid-cols-3 gap-5">
-<div class="m3-card m3-reveal m3-reveal-delay-1 bg-white p-7 rounded-2xl border border-border text-center">
-<div class="w-12 h-12 rounded-full bg-surface flex items-center justify-center mx-auto mb-5">
-<span class="material-icons-round text-2xl text-ts">school</span>
-</div>
-<h4 class="font-semibold mb-2">Mahasiswa Akhir</h4>
-<p class="text-sm text-ts leading-relaxed">Bantuin riset literatur, bikin kerangka skripsi, analisis data penelitian, sampai proofread bahasa Inggris.</p>
-</div>
-<div class="m3-card m3-reveal m3-reveal-delay-2 bg-white p-7 rounded-2xl border border-border text-center">
-<div class="w-12 h-12 rounded-full bg-surface flex items-center justify-center mx-auto mb-5">
-<span class="material-icons-round text-2xl text-ts">code</span>
-</div>
-<h4 class="font-semibold mb-2">Anak IT Enthusiast</h4>
-<p class="text-sm text-ts leading-relaxed">Ngoding project lebih cepat, debug error, dan bikin design UI/UX atau mockup yang keren buat presentasi.</p>
-</div>
-<div class="m3-card m3-reveal m3-reveal-delay-3 bg-white p-7 rounded-2xl border border-border text-center">
-<div class="w-12 h-12 rounded-full bg-surface flex items-center justify-center mx-auto mb-5">
-<span class="material-icons-round text-2xl text-ts">edit_note</span>
-</div>
-<h4 class="font-semibold mb-2">Semua Jurusan</h4>
-<p class="text-sm text-ts leading-relaxed">Bikin essay, rangkum materi kuliah, translate jurnal, atau brainstorm ide project lintas bidang.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Comparison -->
-<section class="py-20 bg-surface border-y border-border" id="comparison">
-<div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-12 m3-reveal">
-<h2 class="text-3xl font-bold tracking-tight">Apa Bedanya dengan Versi Gratisan?</h2>
-</div>
-<div class="overflow-x-auto pb-4 m3-reveal m3-reveal-delay-1">
-<div class="min-w-[700px] bg-white rounded-2xl border border-border overflow-hidden">
-<div class="grid grid-cols-4 text-center">
-<div class="p-4 px-5 text-left border-b border-border text-sm font-medium text-ts">Fitur</div>
-<div class="p-4 border-b border-border text-sm font-semibold">Free</div>
-<div class="p-4 border-b border-border text-sm font-semibold">Go</div>
-<div class="p-4 border-b border-border bg-accent/5 relative">
-<div class="absolute top-0 inset-x-0 h-0.5 bg-accent"></div>
-<div class="flex flex-col items-center gap-1.5">
-<span class="text-sm font-semibold text-accent">Plus</span>
-<span class="m3-badge inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-accent text-white tracking-wide">Rekomendasi</span>
-</div>
-</div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Model AI</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">GPT-5.2 Instant<br/><span class="text-[11px]">(Terbatas)</span></div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">GPT-5.2 Instant</div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Thinking + Instant</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Limit Pesan</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">10 pesan/5 jam</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">10x lebih banyak</div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Unlimited</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Thinking Mode</div>
-<div class="p-3.5 border-b border-gray-50 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 border-b border-gray-50 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">2 Level Mode</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Bikin Gambar (DALL-E)</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">Sangat Terbatas</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">10x lebih banyak</div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Unlimited</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Upload File Docs</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">Terbatas</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">10x lebih banyak</div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Unlimited</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Advanced Voice Mode</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">15 menit/hari</div>
-<div class="p-3.5 border-b border-gray-50 text-[13px] text-tt">Terbatas</div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Unlimited</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts border-b border-gray-50 flex items-center">Custom GPTs</div>
-<div class="p-3.5 border-b border-gray-50 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 border-b border-gray-50 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 border-b border-gray-50 bg-accent/5"><span class="text-[13px] font-medium text-accent">Support</span></div>
-
-<div class="p-3.5 px-5 text-left text-[13px] text-ts flex items-center">Prioritas Jam Sibuk</div>
-<div class="p-3.5 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 text-tt"><span class="material-icons-round text-[15px]">close</span></div>
-<div class="p-3.5 bg-accent/5 text-accent"><span class="material-icons-round text-lg">check</span></div>
-</div>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Pricing -->
-<section class="py-24" id="pricing">
-<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="m3-reveal bg-white rounded-2xl border border-border overflow-hidden shadow-[0_2px_24px_rgba(0,0,0,0.05)] flex flex-col md:flex-row">
-<div class="p-8 md:p-10 md:w-3/5">
-<h2 class="text-2xl font-bold mb-1.5">Harga Murah Meriah</h2>
-<p class="text-ts text-sm mb-7">Lebih murah dari beli seblak tiap hari, tapi manfaatnya jauh lebih ngaruh ke IPK kamu.</p>
-<div class="space-y-3 mb-6">
-<div class="flex items-center gap-2.5">
-<span class="material-icons-round text-accent text-lg">check</span>
-<span class="text-sm">Akses Thinking, Instant, Research Mode</span>
-</div>
-<div class="flex items-center gap-2.5">
-<span class="material-icons-round text-accent text-lg">check</span>
-<span class="text-sm">Chat Unlimited, No Waiting</span>
-</div>
-<div class="flex items-center gap-2.5">
-<span class="material-icons-round text-accent text-lg">check</span>
-<span class="text-sm">Generate gambar Unlimited</span>
-</div>
-<div class="flex items-center gap-2.5">
-<span class="material-icons-round text-accent text-lg">check</span>
-<span class="text-sm">Upload File Docs Unlimited</span>
-</div>
-</div>
-<div class="p-3.5 bg-accent/5 border border-accent/15 rounded-xl flex items-start gap-2.5">
-<span class="material-icons-round text-accent text-lg mt-0.5">card_giftcard</span>
-<div>
-<p class="text-xs font-semibold text-tp mb-0.5">Bonus Eksklusif</p>
-<p class="text-[11px] text-ts">Link Invite <strong>Canva Business 1 Bulan</strong> gratis untuk desain presentasi profesional.</p>
-</div>
-</div>
-</div>
-<div class="p-8 md:p-10 md:w-2/5 bg-surface border-t md:border-t-0 md:border-l border-border flex flex-col justify-center items-center text-center">
-<span class="text-tt text-xs font-medium uppercase tracking-wider mb-2">Promo Terbatas</span>
-<div class="flex items-baseline mb-6">
-<span class="text-4xl font-bold tracking-tight">Rp 20K</span>
-<span class="text-tt ml-1 text-sm">/bulan</span>
-</div>
-<a href="https://wa.me/6281234228779?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20GPT-5.2%20yang%2020K%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayarannya%3F" target="_blank" class="m3-btn w-full py-3 bg-accent hover:bg-accent-hover text-white rounded-full font-medium transition-colors mb-3 inline-block text-center">Beli Sekarang</a>
-<p class="text-[11px] text-tt">Garansi 7 hari uang kembali. Pembayaran via QRIS/Gopay & Shopeepay.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- FAQ -->
-<section class="py-20 bg-surface border-y border-border" id="faq">
-<div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="text-center mb-12 m3-reveal">
-<h2 class="text-3xl font-bold tracking-tight">Yang Sering Ditanyain</h2>
-</div>
-<div class="space-y-2">
-<details class="m3-reveal m3-reveal-delay-1 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Ini akun private atau share bareng orang lain?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Ini akun <strong>100% PRIVATE</strong> khusus buat kamu. Gak ada sharing dengan orang lain sama sekali. Setelah beli, akun langsung jadi milik kamu sepenuhnya dan bisa dipakai kapan aja tanpa gangguan.</p>
-</details>
-<details class="m3-reveal m3-reveal-delay-2 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Berapa lama dikirimnya setelah bayar?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Akun akan dikirim ke WhatsApp kamu dalam waktu <strong>5-10 menit</strong> setelah pembayaran terkonfirmasi oleh CS.</p>
-</details>
-<details class="m3-reveal m3-reveal-delay-3 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Gimana kalau akunnya tiba-tiba error atau ga bisa login?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Ada <strong>garansi full 30 hari</strong>. Kalau akun bermasalah (ga bisa login/fitur plus hilang), langsung hubungi CS dan akan diganti akun baru <strong>gratis</strong>.</p>
-</details>
-<details class="m3-reveal m3-reveal-delay-4 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Apa sih bedanya Thinking Mode sama yang biasa?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Thinking Mode itu AI-nya <strong>mikir dulu</strong> sebelum jawab. Jadi buat masalah kompleks kayak analisis data penelitian atau riset skripsi, hasilnya jauh lebih <strong>akurat dan detail</strong>.</p>
-</details>
-<details class="m3-reveal m3-reveal-delay-1 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Bisa order untuk beberapa bulan sekaligus?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Untuk saat ini <strong>hanya bisa order 1 bulan</strong>. Setelah masa aktif habis, kamu bisa perpanjang lagi dengan hubungi CS.</p>
-</details>
-<details class="m3-reveal m3-reveal-delay-2 group bg-white rounded-xl border border-border [&_summary::-webkit-details-marker]:hidden">
-<summary class="flex items-center justify-between p-4 cursor-pointer text-sm font-medium hover:bg-surface/50 rounded-xl transition-colors duration-200">
-Bonus Canva Business-nya gimana cara pakainya?
-<span class="material-icons-round text-tt text-xl transition-transform duration-300 group-open:rotate-180">expand_more</span>
-</summary>
-<p class="px-4 pb-4 text-[13px] text-ts leading-relaxed">Setelah transaksi selesai, kamu akan dapat <strong>link invite Canva Business</strong> yang bisa langsung dipakai. Gratis 1 bulan full akses untuk bikin desain presentasi, poster, infografis, dan banyak lagi.</p>
-</details>
-</div>
-</div>
-</section>
-
-<!-- Terms -->
-<section class="py-20" id="terms">
-<div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-<div class="m3-reveal bg-white rounded-2xl border border-border p-7 md:p-10">
-<div class="flex items-start gap-3 mb-6">
-<div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0">
-<span class="material-icons-round text-xl">gavel</span>
-</div>
-<div>
-<h3 class="text-xl font-bold mb-1">Syarat & Ketentuan</h3>
-<p class="text-ts text-[13px]">Wajib dibaca sebelum melakukan pembelian. Dengan membeli, kamu otomatis menyetujui ketentuan berikut:</p>
-</div>
-</div>
-<div class="space-y-3">
-<div class="flex gap-3 p-3.5 bg-surface rounded-xl">
-<div class="w-6 h-6 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-<span class="font-bold text-accent text-xs">1</span>
-</div>
-<div>
-<h4 class="font-semibold text-[13px] mb-0.5">Order Hanya 1 Bulan</h4>
-<p class="text-ts text-[12px] leading-relaxed">Pembelian <strong>hanya bisa untuk 1 bulan</strong>, tidak bisa order beberapa bulan sekaligus.</p>
-</div>
-</div>
-<div class="flex gap-3 p-3.5 bg-surface rounded-xl">
-<div class="w-6 h-6 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-<span class="font-bold text-accent text-xs">2</span>
-</div>
-<div>
-<h4 class="font-semibold text-[13px] mb-0.5">Login Dengan Akun dari CS</h4>
-<p class="text-ts text-[12px] leading-relaxed">Wajib <strong>login menggunakan akun yang diberikan oleh CS</strong>. Tidak bisa pakai akun pribadi.</p>
-</div>
-</div>
-<div class="flex gap-3 p-3.5 bg-surface rounded-xl">
-<div class="w-6 h-6 rounded-full bg-accent/10 flex items-center justify-center flex-shrink-0 mt-0.5">
-<span class="font-bold text-accent text-xs">3</span>
-</div>
-<div>
-<h4 class="font-semibold text-[13px] mb-0.5">Kirim Screenshot Konfirmasi</h4>
-<p class="text-ts text-[12px] leading-relaxed"><strong>Wajib kirim screenshot setelah login</strong> ke CS dalam waktu <strong>maksimal 5 jam</strong> setelah terima akun.</p>
-</div>
-</div>
-<div class="flex gap-3 p-3.5 bg-red-50 rounded-xl border border-red-100">
-<div class="w-6 h-6 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 mt-0.5">
-<span class="material-icons-round text-red-500 text-xs">block</span>
-</div>
-<div>
-<h4 class="font-semibold text-[13px] mb-0.5">Jangan Ubah Setting Berlangganan</h4>
-<p class="text-ts text-[12px] leading-relaxed"><strong>Dilarang keras</strong> otak-atik bagian setting/payment/subscription. Pelanggaran = akun dinonaktifkan tanpa refund.</p>
-</div>
-</div>
-<div class="flex gap-3 p-3.5 bg-red-50 rounded-xl border border-red-100">
-<div class="w-6 h-6 rounded-full bg-red-100 flex items-center justify-center flex-shrink-0 mt-0.5">
-<span class="material-icons-round text-red-500 text-xs">block</span>
-</div>
-<div>
-<h4 class="font-semibold text-[13px] mb-0.5">Dilarang Share atau Jual Akun</h4>
-<p class="text-ts text-[12px] leading-relaxed"><strong>Dilarang keras</strong> jual atau share email & password ke orang lain. Pelanggaran = akun suspended permanent.</p>
-</div>
-</div>
-</div>
-<div class="mt-5 p-3.5 bg-surface border border-border rounded-xl">
-<p class="text-[11px] text-ts leading-relaxed"><strong>Penting:</strong> Dengan melakukan pembayaran, kamu dianggap telah membaca, memahami, dan menyetujui seluruh syarat & ketentuan di atas.</p>
-</div>
-</div>
-</div>
-</section>
-</main>
-
-<script>
-// === SHINE REVEAL LOOP ===
-document.addEventListener('DOMContentLoaded', () => {
-    const el = document.getElementById('hero-heading');
-    const text = el.textContent.trim();
-    el.textContent = '';
-
-    const sweepDuration = 2.5;
-    const animDuration = 5;
-    const shineEndPercent = 0.24;
-    const holdTime = 2000;
-    const fadeOutTime = 800;
-    const pauseTime = 600;
-    const spans = [];
-    let totalChars = 0;
-
-    text.split('').forEach(char => {
-        if (char === ' ') {
-            el.appendChild(document.createTextNode(' '));
-        } else {
-            const span = document.createElement('span');
-            span.textContent = char;
-            span.className = 'shine-letter';
-            el.appendChild(span);
-            spans.push(span);
-            totalChars++;
         }
-    });
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
 
-    function runShineLoop() {
-        el.style.transition = 'none';
-        el.style.opacity = '1';
-        spans.forEach(span => { span.style.animation = 'none'; });
-        void el.offsetHeight;
+<body class="bg-background-light text-text-main font-display selection:bg-primary/20 selection:text-primary">
 
-        spans.forEach((span, i) => {
-            const delay = (i / totalChars) * sweepDuration;
-            span.style.animation = `letter-shine-reveal ${animDuration}s ease-in-out ${delay}s both`;
-        });
+    <!-- Sticky Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav px-4">
+        <div class="max-w-7xl mx-auto">
+            <div id="nav-pill" class="nav-pill px-4 sm:px-6">
+                <!-- Top Row -->
+                <div class="flex justify-between items-center h-14">
+                    <!-- Logo -->
+                    <div class="flex items-center gap-2 cursor-pointer group ml-4">
 
-        const lastDelay = ((totalChars - 1) / totalChars) * sweepDuration;
-        const visualEnd = (lastDelay + animDuration * shineEndPercent) * 1000;
+                        <div
+                            class="w-8 h-8 rounded-lg bg-primary/10 flex items-center justify-center transition-transform group-hover:scale-105">
+                            <svg width="20" height="20" viewBox="0 0 41 41" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M37.532 16.87a9.963 9.963 0 0 0-.856-8.184 10.078 10.078 0 0 0-10.855-4.835A9.964 9.964 0 0 0 18.306.5a10.079 10.079 0 0 0-9.614 6.977 9.967 9.967 0 0 0-6.664 4.834 10.08 10.08 0 0 0 1.24 11.817 9.965 9.965 0 0 0 .856 8.185 10.079 10.079 0 0 0 10.855 4.835 9.965 9.965 0 0 0 7.516 3.35 10.078 10.078 0 0 0 9.617-6.981 9.967 9.967 0 0 0 6.663-4.834 10.079 10.079 0 0 0-1.243-11.813ZM22.498 37.886a7.474 7.474 0 0 1-4.799-1.735c.061-.033.168-.091.237-.134l7.964-4.6a1.294 1.294 0 0 0 .655-1.134V19.054l3.366 1.944a.12.12 0 0 1 .066.092v9.299a7.505 7.505 0 0 1-7.49 7.496ZM6.392 31.006a7.471 7.471 0 0 1-.894-5.023c.06.036.162.099.237.141l7.964 4.6a1.297 1.297 0 0 0 1.308 0l9.724-5.614v3.888a.12.12 0 0 1-.048.103l-8.051 4.649a7.504 7.504 0 0 1-10.24-2.744ZM4.297 13.62A7.469 7.469 0 0 1 8.2 10.333c0 .068-.004.19-.004.274v9.201a1.294 1.294 0 0 0 .654 1.132l9.723 5.614-3.366 1.944a.12.12 0 0 1-.114.012L7.044 23.86a7.504 7.504 0 0 1-2.747-10.24Zm27.658 6.437-9.724-5.615 3.367-1.943a.121.121 0 0 1 .113-.012l8.051 4.649a7.498 7.498 0 0 1-1.158 13.528v-9.476a1.293 1.293 0 0 0-.649-1.131Zm3.35-5.043c-.059-.037-.162-.099-.236-.141l-7.965-4.6a1.298 1.298 0 0 0-1.308 0l-9.723 5.614v-3.888a.12.12 0 0 1 .048-.103l8.05-4.645a7.497 7.497 0 0 1 11.135 7.763Zm-21.063 6.929-3.367-1.944a.12.12 0 0 1-.065-.092v-9.299a7.497 7.497 0 0 1 12.293-5.756 6.94 6.94 0 0 0-.236.134l-7.965 4.6a1.294 1.294 0 0 0-.654 1.132l-.006 11.225Zm1.829-3.943 4.33-2.501 4.332 2.5v5l-4.331 2.5-4.331-2.5V18Z"
+                                    fill="currentColor" class="text-primary" />
+                            </svg>
+                        </div>
+                        <span class="text-lg font-bold tracking-tight text-neutral-900">ChatGPT <span
+                                class="text-primary">Plus</span></span>
+                    </div>
 
-        setTimeout(() => {
-            el.style.transition = `opacity ${fadeOutTime}ms ease-out`;
-            el.style.opacity = '0';
-            setTimeout(() => { runShineLoop(); }, fadeOutTime + pauseTime);
-        }, visualEnd + holdTime);
-    }
+                    <!-- Desktop Links -->
+                    <div class="hidden md:flex items-center gap-6">
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#fitur">Fitur</a>
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#perbandingan">Perbandingan</a>
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#cara-kerja">Cara Order</a>
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#pricing">Harga</a>
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#faq">FAQ</a>
+                        <a class="text-sm font-medium text-neutral-600 hover:text-primary transition-colors"
+                            href="#syarat-ketentuan">S&amp;K</a>
+                    </div>
 
-    runShineLoop();
-});
+                    <div class="flex items-center gap-2 mr-4">
 
-// Scroll reveal
-const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('visible'); });
-}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-document.querySelectorAll('.m3-reveal').forEach(el => observer.observe(el));
+                        <!-- CTA Desktop only -->
+                        <a class="hidden md:inline-flex md-ripple md-btn items-center justify-center h-9 px-4 rounded-full bg-primary hover:bg-primary-dark text-white text-sm font-semibold shadow-sm hover:shadow-glow"
+                            href="#pricing">
+                            Beli Sekarang
+                        </a>
+                        <!-- Hamburger Mobile only -->
+                        <button id="hamburger-btn"
+                            class="md:hidden flex items-center justify-center w-9 h-9 rounded-full hover:bg-neutral-100 transition-colors"
+                            onclick="toggleMobileNav()" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-nav-links">
+                            <span id="hamburger-icon"
+                                class="material-symbols-outlined text-neutral-700 text-[22px] transition-transform duration-300">menu</span>
+                        </button>
+                    </div>
+                </div>
 
-// Ripple
-document.querySelectorAll('.m3-ripple').forEach(el => {
-    el.addEventListener('mousemove', (e) => {
-        const rect = el.getBoundingClientRect();
-        el.style.setProperty('--x', ((e.clientX - rect.left) / rect.width * 100) + '%');
-        el.style.setProperty('--y', ((e.clientY - rect.top) / rect.height * 100) + '%');
-    });
-});
-
-// Model Selector
-const modelBtn = document.getElementById('modelBtn');
-const modelLabel = document.getElementById('modelLabel');
-const modelDropdown = document.getElementById('modelDropdown');
-const dropdownArrow = document.getElementById('dropdownArrow');
-const modelOptions = document.querySelectorAll('.model-option');
-let dropdownOpen = false;
-
-modelBtn.addEventListener('click', (e) => {
-    e.stopPropagation();
-    dropdownOpen = !dropdownOpen;
-    modelDropdown.classList.toggle('hidden');
-    dropdownArrow.style.transform = dropdownOpen ? 'rotate(180deg)' : 'rotate(0deg)';
-});
-
-modelOptions.forEach(option => {
-    option.addEventListener('click', (e) => {
-        e.stopPropagation();
-        modelOptions.forEach(opt => {
-            opt.classList.remove('active');
-            opt.querySelector('.model-check').style.opacity = '0';
-        });
-        option.classList.add('active');
-        option.querySelector('.model-check').style.opacity = '1';
-        modelLabel.textContent = option.getAttribute('data-label');
-        modelDropdown.classList.add('hidden');
-        dropdownOpen = false;
-        dropdownArrow.style.transform = 'rotate(0deg)';
-    });
-});
-
-document.addEventListener('click', () => {
-    modelDropdown.classList.add('hidden');
-    dropdownOpen = false;
-    dropdownArrow.style.transform = 'rotate(0deg)';
-});
-modelDropdown.addEventListener('click', (e) => e.stopPropagation());
-
-// === Model Label Auto-Cycling Animation ===
-(() => {
-    const label = document.getElementById('modelLabel');
-    const models = ['ChatGPT 5.2', 'ChatGPT 5.2 Instant', 'ChatGPT 5.2 Thinking'];
-    let currentIdx = 0;
-    const displayTime = 3000;
-    const fadeTime = 400;
-
-    function cycleModel() {
-        // 1. Slide out ke atas + fade
-        label.classList.add('slide-out');
-
-        setTimeout(() => {
-            // 2. Ganti teks + posisi siap masuk dari bawah
-            currentIdx = (currentIdx + 1) % models.length;
-            label.textContent = models[currentIdx];
-            label.classList.remove('slide-out');
-            label.classList.add('slide-in-ready');
-
-            // 3. Force reflow
-            void label.offsetHeight;
-
-            // 4. Slide in dari bawah + fade in
-            label.classList.remove('slide-in-ready');
-
-            // 5. Tunggu → cycle lagi
-            setTimeout(cycleModel, displayTime);
-        }, fadeTime);
-    }
-
-    setTimeout(cycleModel, displayTime);
-})();
-</script>
+                <!-- Mobile Dropdown (inside the pill) -->
+                <div id="mobile-nav-links" class="md:hidden">
+                    <div class="border-t border-neutral-100 mx-1"></div>
+                    <div class="flex flex-col items-center py-2 pb-3">
+                        <div class="flex flex-col w-fit">
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#fitur" onclick="toggleMobileNav()">
+                                <span
+                                    class="material-symbols-outlined text-neutral-400 text-[20px]">auto_awesome</span>Fitur
+                            </a>
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#perbandingan" onclick="toggleMobileNav()">
+                                <span
+                                    class="material-symbols-outlined text-neutral-400 text-[20px]">compare</span>Perbandingan
+                            </a>
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#cara-kerja" onclick="toggleMobileNav()">
+                                <span
+                                    class="material-symbols-outlined text-neutral-400 text-[20px]">rocket_launch</span>Cara
+                                Order
+                            </a>
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#pricing" onclick="toggleMobileNav()">
+                                <span class="material-symbols-outlined text-neutral-400 text-[20px]">sell</span>Harga
+                            </a>
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#faq" onclick="toggleMobileNav()">
+                                <span class="material-symbols-outlined text-neutral-400 text-[20px]">help</span>FAQ
+                            </a>
+                            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-xl text-sm font-medium text-neutral-700 hover:bg-neutral-50 hover:text-primary transition-colors"
+                                href="#syarat-ketentuan" onclick="toggleMobileNav()">
+                                <span class="material-symbols-outlined text-neutral-400 text-[20px]">gavel</span>S&amp;K
+                            </a>
+                        </div>
+                    </div>
 
 
-</body></html>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+    <main>
+    <section class="hero" id="top">
+        <div class="hero-inner">
+            <h1>Lebih banyak ide.<br>Lebih sedikit hambatan.</h1>
+            <p class="hero-description">Dari tugas kuliah sampai project berikutnya. Bawa riset, tulisan, dan coding kamu lebih jauh dengan ChatGPT Plus.</p>
+            <div class="hero-actions"><a class="button button-primary" href="#pricing">Dapatkan Plus <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a><a class="button button-secondary" href="#fitur">Jelajahi fitur</a></div>
+            <p class="hero-caption">Akun privat dari kami. Masa aktif 1 bulan.</p>
+        </div>
+    </section>
+
+    <!-- Bento Features Grid -->
+    <section class="product-section bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <!-- Product preview with interactive model picker -->
+            <div class="product-demo max-w-5xl mx-auto">
+                <div class="mockup-frame flex bg-white overflow-hidden" style="min-height:min(480px, 75vh)">
+                    <div class="hidden md:flex flex-col items-center py-4 px-2 border-r border-neutral-100 bg-neutral-50/50 gap-3 w-12 shrink-0" aria-hidden="true">
+                        <div class="w-8 h-8 flex items-center justify-center mb-2"><svg width="20" height="20" viewBox="0 0 41 41" fill="none">
+                                <path
+                                    d="M37.532 16.87a9.963 9.963 0 0 0-.856-8.184 10.078 10.078 0 0 0-10.855-4.835A9.964 9.964 0 0 0 18.306.5a10.079 10.079 0 0 0-9.614 6.977 9.967 9.967 0 0 0-6.664 4.834 10.08 10.08 0 0 0 1.24 11.817 9.965 9.965 0 0 0 .856 8.185 10.079 10.079 0 0 0 10.855 4.835 9.965 9.965 0 0 0 7.516 3.35 10.078 10.078 0 0 0 9.617-6.981 9.967 9.967 0 0 0 6.663-4.834 10.079 10.079 0 0 0-1.243-11.813ZM22.498 37.886a7.474 7.474 0 0 1-4.799-1.735c.061-.033.168-.091.237-.134l7.964-4.6a1.294 1.294 0 0 0 .655-1.134V19.054l3.366 1.944a.12.12 0 0 1 .066.092v9.299a7.505 7.505 0 0 1-7.49 7.496ZM6.392 31.006a7.471 7.471 0 0 1-.894-5.023c.06.036.162.099.237.141l7.964 4.6a1.297 1.297 0 0 0 1.308 0l9.724-5.614v3.888a.12.12 0 0 1-.048.103l-8.051 4.649a7.504 7.504 0 0 1-10.24-2.744ZM4.297 13.62A7.469 7.469 0 0 1 8.2 10.333c0 .068-.004.19-.004.274v9.201a1.294 1.294 0 0 0 .654 1.132l9.723 5.614-3.366 1.944a.12.12 0 0 1-.114.012L7.044 23.86a7.504 7.504 0 0 1-2.747-10.24Zm27.658 6.437-9.724-5.615 3.367-1.943a.121.121 0 0 1 .113-.012l8.051 4.649a7.498 7.498 0 0 1-1.158 13.528v-9.476a1.293 1.293 0 0 0-.649-1.131Zm3.35-5.043c-.059-.037-.162-.099-.236-.141l-7.965-4.6a1.298 1.298 0 0 0-1.308 0l-9.723 5.614v-3.888a.12.12 0 0 1 .048-.103l8.05-4.645a7.497 7.497 0 0 1 11.135 7.763Zm-21.063 6.929-3.367-1.944a.12.12 0 0 1-.065-.092v-9.299a7.497 7.497 0 0 1 12.293-5.756 6.94 6.94 0 0 0-.236.134l-7.965 4.6a1.294 1.294 0 0 0-.654 1.132l-.006 11.225Zm1.829-3.943 4.33-2.501 4.332 2.5v5l-4.331 2.5-4.331-2.5V18Z"
+                                    fill="currentColor" class="text-neutral-800" />
+                            </svg></div>
+                        <span class="material-symbols-outlined text-neutral-500 text-[20px]">edit_square</span>
+                        <span class="material-symbols-outlined text-neutral-500 text-[20px]">search</span>
+                        <span class="material-symbols-outlined text-neutral-500 text-[20px]">folder_copy</span>
+                    </div>
+                    <div class="flex-1 flex flex-col min-w-0">
+                        <div class="px-4 py-3 flex items-center relative">
+                            <button type="button" id="mockup-trigger" aria-label="Pilih model" aria-expanded="false" aria-controls="mockup-dropdown"
+                                class="flex items-center gap-1 text-[15px] font-semibold text-neutral-900 cursor-pointer hover:bg-neutral-100 px-2 py-1 rounded-lg transition-colors"
+                                onclick="toggleMockupDropdown()">
+                                <span id="mockup-selector-text" class="transition-all duration-300 ease-in-out whitespace-nowrap">Astra 6.2</span>
+                                <span id="mockup-chevron" class="material-symbols-outlined text-neutral-400 text-[18px] transition-transform duration-300 ease-in-out" aria-hidden="true">expand_more</span>
+                            </button>
+                            <div id="mockup-dropdown" inert aria-hidden="true" role="group" aria-label="Pilihan model"
+                                class="absolute top-12 left-3 w-72 max-w-[calc(100vw-5rem)] bg-white rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.12)] border border-neutral-200/80 z-50 py-2 overflow-hidden transition-all duration-300 ease-in-out origin-top-left opacity-0 scale-95 pointer-events-none">
+                                <div class="px-4 py-2.5 text-[13px] font-medium text-neutral-400">ChatGPT Plus</div>
+                                <button type="button" class="mockup-option w-full text-left flex items-center justify-between px-4 py-3 hover:bg-neutral-50 cursor-pointer transition-colors" data-value="Astra 6.2" aria-pressed="true" onclick="selectMockupModel(this)">
+                                    <span class="min-w-0 pr-3"><span class="block text-[14px] font-semibold text-neutral-900">Astra 6.2</span><span class="block text-[12px] text-neutral-500 leading-relaxed mt-0.5">Untuk analisis mendalam dan riset.</span></span>
+                                    <span class="mockup-check material-symbols-outlined text-neutral-900 text-[20px] transition-opacity duration-200 opacity-100" aria-hidden="true">check</span>
+                                </button>
+                                <button type="button" class="mockup-option w-full text-left flex items-center justify-between px-4 py-3 hover:bg-neutral-50 cursor-pointer transition-colors" data-value="Sol 6.2" aria-pressed="false" onclick="selectMockupModel(this)">
+                                    <span class="min-w-0 pr-3"><span class="block text-[14px] font-semibold text-neutral-900">Sol 6.2</span><span class="block text-[12px] text-neutral-500 leading-relaxed mt-0.5">Untuk tanya jawab dan tugas harian.</span></span>
+                                    <span class="mockup-check material-symbols-outlined text-neutral-900 text-[20px] transition-opacity duration-200 opacity-0" aria-hidden="true">check</span>
+                                </button>
+                                <button type="button" class="mockup-option w-full text-left flex items-center justify-between px-4 py-3 hover:bg-neutral-50 cursor-pointer transition-colors" data-value="Terra 6.1" aria-pressed="false" onclick="selectMockupModel(this)">
+                                    <span class="min-w-0 pr-3"><span class="block text-[14px] font-semibold text-neutral-900">Terra 6.1</span><span class="block text-[12px] text-neutral-500 leading-relaxed mt-0.5">Untuk menulis dan mengembangkan ide.</span></span>
+                                    <span class="mockup-check material-symbols-outlined text-neutral-900 text-[20px] transition-opacity duration-200 opacity-0" aria-hidden="true">check</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="flex-1 flex flex-col items-center justify-center px-4 pb-8" aria-hidden="true">
+                            <h3 id="mockup-greeting" class="text-neutral-900 mb-8 text-center">Apa yang bisa saya bantu?</h3>
+                            <div class="w-full max-w-2xl bg-neutral-100/80 border border-neutral-200/60 rounded-2xl px-4 py-3.5 flex items-center gap-3">
+                                <span class="material-symbols-outlined text-neutral-500 text-[22px] shrink-0">add</span>
+                                <span class="flex-1 min-w-0 text-sm text-neutral-400">Tanyakan apa saja</span>
+                                <span class="material-symbols-outlined text-neutral-400 text-[20px] shrink-0">mic</span>
+                                <span class="w-8 h-8 rounded-full bg-neutral-900 flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-white text-[18px]">arrow_upward</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div id="fitur" class="text-center max-w-3xl mx-auto mb-16 md-reveal scroll-mt-24">
+                <h2 class="text-3xl font-bold tracking-tight text-neutral-900 sm:text-4xl mb-4">Ruang lebih luas untuk berkarya.</h2>
+
+
+                <p class="text-lg text-neutral-600">Tools untuk berpikir, membuat, dan menyelesaikan pekerjaan.
+                    Dalam satu tempat yang sudah kamu kenal.</p>
+            </div>
+            <div class="feature-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div
+                    class="md-reveal md-elevate bento-card bento-card-highlight md:col-span-2 md:row-span-2 justify-between">
+                    <div>
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+                            <span class="material-symbols-outlined text-[28px]">all_inclusive</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-neutral-900 mb-2">Lebih Banyak Ruang untuk Ide Kamu</h3>
+                        <p class="text-neutral-600 text-sm leading-relaxed">Akses Astra 6.2, Sol 6.2, dan Terra 6.1 untuk bantu tugas, proyek, dan penelitian.
+                            Pesan serta unggahan lebih banyak dibanding versi gratis, dengan batas pemakaian sesuai paket Plus.</p>
+                    </div>
+                    <div class="mt-4 flex flex-wrap gap-2">
+                        <span
+                            class="inline-flex items-center px-2.5 py-1 rounded-lg bg-primary/10 text-primary text-xs font-semibold">Astra 6.2</span>
+                        <span
+                            class="inline-flex items-center px-2.5 py-1 rounded-lg bg-primary/10 text-primary text-xs font-semibold">Sol 6.2</span>
+                        <span
+                            class="inline-flex items-center px-2.5 py-1 rounded-lg bg-primary/10 text-primary text-xs font-semibold">Terra 6.1</span>
+                    </div>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600">
+                        <span class="material-symbols-outlined">psychology</span>
+                    </div>
+                    <h3 class="text-base font-bold text-neutral-900">Model Penalaran Canggih</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Kemampuan mikir AI yang jauh lebih pinter dan
+                        akurat buat ngerjain tugas kompleks.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">chat</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Chat &amp; Upload Lebih Banyak</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Kirim chat dan upload file jauh lebih banyak dari
+                        versi biasa.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">image</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Bikin Gambar Lebih Cepat</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Generate gambar AI lebih banyak dan prosesnya makin
+                        ngebut.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">explore</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Deep Research &amp; Mode Agen</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Riset otomatis yang mendalam plus mode agen buat
+                        tugas-tugas berat.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">memory</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Memori &amp; Konteks Luas</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">AI inget percakapan lebih panjang, jadi responnya
+                        makin nyambung dan relevan.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card bento-card-blue md:col-span-2 md:row-span-2 justify-between">
+    <div><div class="w-12 h-12 rounded-xl bg-neutral-100/60 flex items-center justify-center text-neutral-600 mb-3"><span class="material-symbols-outlined text-[28px]">school</span></div>
+    <h3 class="text-xl font-bold text-neutral-900 mb-2">Satu Tempat untuk Tugas &amp; Proyek</h3>
+    <p class="text-neutral-600 text-sm leading-relaxed">Rangkum jurnal, pahami dokumen, susun kerangka tulisan, dan cari ide presentasi. Simpan konteks pekerjaan dalam proyek supaya mudah dilanjutkan.</p></div>
+    <div class="mt-4 flex flex-wrap gap-2"><span class="px-3 py-1.5 rounded-lg bg-white text-sm border border-neutral-200">Riset skripsi</span><span class="px-3 py-1.5 rounded-lg bg-white text-sm border border-neutral-200">Analisis dokumen</span><span class="px-3 py-1.5 rounded-lg bg-white text-sm border border-neutral-200">Coding project</span></div>
+</div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600">
+                        <span class="material-symbols-outlined">dashboard_customize</span>
+                    </div>
+                    <h3 class="text-base font-bold text-neutral-900">Proyek &amp; GPT Kustom</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Bikin proyek, atur tugas, dan custom GPT sesuai
+                        kebutuhan kamu.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600">
+                        <span class="material-symbols-outlined">smart_toy</span>
+                    </div>
+                    <h3 class="text-base font-bold text-neutral-900">Agen Codex &amp; Video Sora</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Bantu coding dan eksplorasi video AI sesuai
+                        ketersediaan dan batas pemakaian paket.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600">
+                        <span class="material-symbols-outlined">new_releases</span>
+                    </div>
+                    <h3 class="text-base font-bold text-neutral-900">Akses Fitur Baru Duluan</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Jadi yang pertama nyobain fitur-fitur terbaru dari
+                        OpenAI.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card md:col-span-2">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600">
+                        <span class="material-symbols-outlined">business_center</span>
+                    </div>
+                    <h3 class="text-base font-bold text-neutral-900">Canvas &amp; Analisis Data</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Analisis data, akses canvas, buat proyek, dan
+                        custom GPT kamu.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">encrypted</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Kontrol Privasi Akun</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Kelola riwayat percakapan dan pengaturan data di akun kamu.
+                        Hindari mengunggah informasi pribadi atau dokumen rahasia.</p>
+                </div>
+                <div class="md-reveal md-elevate bento-card">
+                    <div class="w-10 h-10 rounded-xl bg-neutral-50 flex items-center justify-center text-neutral-600"><span
+                            class="material-symbols-outlined">terminal</span></div>
+                    <h3 class="text-base font-bold text-neutral-900">Codex &amp; Agen ChatGPT</h3>
+                    <p class="text-neutral-500 text-sm leading-relaxed">Penalaran dan aksi otomatis di seluruh dokumen,
+                        tools, dan basis kode kamu.</p>
+                </div>
+            </div>
+            <!-- Mini Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6">
+                <div class="mini-card md-elevate">
+                    <div
+                        class="w-8 h-8 rounded-lg  bg-neutral-100 flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-neutral-600 text-[18px]">neurology</span>
+                    </div>
+                    <p class="text-sm font-semibold text-neutral-900 leading-tight">Astra, Sol &amp; Terra</p>
+                </div>
+                <div class="mini-card md-elevate">
+                    <div
+                        class="w-8 h-8 rounded-lg  bg-neutral-100 flex items-center justify-center shrink-0">
+                        <span class="material-symbols-outlined text-neutral-600 text-[18px]">palette</span>
+                    </div>
+                    <p class="text-sm font-semibold text-neutral-900 leading-tight">Generate Gambar</p>
+                </div>
+                <div class="mini-card md-elevate">
+                    <div
+                        class="w-8 h-8 rounded-lg  bg-neutral-100 flex items-center justify-center shrink-0">
+                        <svg width="18" height="18" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient gradientUnits="userSpaceOnUse" id="sora-bg" x1="12" x2="12" y1="0"
+                                    y2="24">
+                                    <stop stop-color="#262626"></stop>
+                                    <stop offset="1" stop-color="#525252"></stop>
+                                </linearGradient>
+                                <linearGradient gradientUnits="userSpaceOnUse" id="sora-fg" x1="9.859" x2="14.219"
+                                    y1="3" y2="21.017">
+                                    <stop stop-color="#fff"></stop>
+                                    <stop offset="1" stop-color="#d4d4d4"></stop>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="12" cy="12" r="12" fill="url(#sora-bg)" />
+                            <path d="M9.726 11.36a.306.306 0 110 .612.306.306 0 010-.612z" fill="url(#sora-fg)"></path>
+                            <path clip-rule="evenodd"
+                                d="M8.408 9.561c.033-.009.065.002.096.033.145.15.292.298.44.447l.021.016c.01.005.017.009.024.01l.608.157c.042.01.068.033.077.066.009.035-.002.067-.033.098l-.447.439a.098.098 0 00-.016.022.1.1 0 00-.01.024l-.157.607c-.01.042-.033.068-.067.077-.034.01-.066-.002-.096-.033l-.44-.446a.117.117 0 00-.047-.027c-.202-.053-.405-.105-.607-.156-.042-.01-.068-.033-.077-.068-.01-.033.002-.066.033-.096.15-.146.298-.292.447-.44a.092.092 0 00.016-.021.101.101 0 00.01-.025l.157-.607c.01-.042.033-.068.068-.077z"
+                                fill="url(#sora-fg)" fill-rule="evenodd"></path>
+                            <path d="M14.87 9.982a.307.307 0 110 .613.307.307 0 010-.613z" fill="url(#sora-fg)"></path>
+                            <path clip-rule="evenodd"
+                                d="M13.553 8.187c.035-.01.067.002.097.032l.438.448a.117.117 0 00.046.026l.606.158c.042.01.067.033.077.068.009.033-.002.065-.034.095l-.447.438a.123.123 0 00-.027.046l-.157.605c-.01.042-.034.068-.068.077-.034.009-.066-.002-.096-.033-.145-.15-.291-.299-.437-.447a.09.09 0 00-.022-.017.09.09 0 00-.025-.01l-.605-.158c-.042-.01-.068-.033-.077-.067-.009-.034.002-.066.033-.096.15-.145.298-.291.447-.437a.093.093 0 00.017-.022.1.1 0 00.01-.025l.158-.605c.01-.042.033-.068.066-.076z"
+                                fill="url(#sora-fg)" fill-rule="evenodd"></path>
+                            <path clip-rule="evenodd"
+                                d="M9.065 3.343a4.577 4.577 0 012.284-.311c1 .114 1.891.54 2.673 1.274a.086.086 0 00.08.022 4.549 4.549 0 013.046.275l.047.021.116.058a4.58 4.58 0 012.188 2.398c.209.51.314 1.041.316 1.595.015.415-.03.823-.135 1.224a.12.12 0 00.03.116c.594.606.988 1.329 1.183 2.168.289 1.426-.007 2.71-.887 3.855l-.136.166a4.546 4.546 0 01-2.201 1.387.12.12 0 00-.08.077c-.191.551-.384 1.023-.741 1.494-.9 1.186-2.221 1.846-3.711 1.838-1.187-.006-2.24-.44-3.157-1.302a.106.106 0 00-.106-.024c-.388.125-.78.144-1.203.139a4.44 4.44 0 01-1.946-.467 4.542 4.542 0 01-1.61-1.336c-.152-.201-.303-.391-.413-.616a5.805 5.805 0 01-.37-.961 4.58 4.58 0 01-.013-2.299.122.122 0 00.005-.055.084.084 0 00-.027-.048 4.466 4.466 0 01-1.035-1.651 3.896 3.896 0 01-.25-1.192 5.183 5.183 0 01.141-1.6c.337-1.112.982-1.985 1.933-2.619.212-.14.412-.25.601-.329.215-.09.43-.165.646-.228a.096.096 0 00.065-.065 4.51 4.51 0 01.828-1.616 4.535 4.535 0 011.839-1.388zm.723 5.735c-.865-.614-2.048-.31-2.483.656-.226.5-.27 1.026-.133 1.58l.108.44.195.712c.08.4.232.765.459 1.096l.022.032c.12.142.252.272.394.389 1.039.854 2.456.284 2.739-.992l.037-.16.01-.06c.044-.3.03-.594-.04-.882a35.608 35.608 0 00-.41-1.517c-.163-.554-.462-.985-.898-1.294zm5.328-1.235c-.646-.6-1.643-.623-2.285-.019-.25.235-.425.552-.523.949a2.603 2.603 0 000 1.226l.01.04.042.136c.095.315.183.625.264.93.085.317.152.53.204.638.43.905 1.365 1.556 2.382 1.141.946-.386 1.23-1.507 1.016-2.415a9.78 9.78 0 00-.105-.41c-.15-.583-.256-.976-.321-1.179a2.41 2.41 0 00-.684-1.037z"
+                                fill="url(#sora-fg)" fill-rule="evenodd"></path>
+                        </svg>
+                    </div>
+                    <p class="text-sm font-semibold text-neutral-900 leading-tight">Sora Video</p>
+                </div>
+
+                <div class="mini-card md-elevate">
+                    <div
+                        class="w-8 h-8 rounded-lg  bg-neutral-100 flex items-center justify-center shrink-0">
+                        <svg width="18" height="18" viewBox="0 0 256 256" fill="#000000"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M102.592026,228.637024 C59.733601,215.178757 33.498459,186.704254 27.137192,142.736481 C18.456427,82.736778 61.945099,34.019115 115.784630,26.932121 C168.983795,19.929422 218.041092,55.141361 229.769104,107.585815 C242.211639,163.225266 203.525238,220.867096 147.490906,230.411621 C132.485992,232.967468 117.702713,232.452805 102.592026,228.637024 M208.694092,144.212677 C209.812790,139.643799 209.784531,134.971176 209.973465,130.315308 C211.772476,85.978928 171.957718,41.787483 118.265121,48.604851 C72.431564,54.424351 41.368221,97.715363 49.198303,143.263641 C57.519001,191.665924 108.500267,222.130859 154.788559,205.895248 C183.816971,195.713531 201.242661,174.696335 208.694092,144.212677z" />
+                            <path
+                                d="M117.317398,129.768982 C116.495644,135.489609 112.931236,139.454956 110.541046,143.969040 C107.588150,149.545853 104.368828,154.996643 100.996086,160.332123 C97.213158,166.316483 91.352516,167.866547 86.081940,164.617126 C80.719933,161.311340 79.270386,155.507568 82.570000,149.450851 C85.749176,143.615204 89.004784,137.803909 92.585197,132.211365 C94.400795,129.375443 94.216019,127.234657 92.497322,124.512093 C89.039169,119.034103 85.763947,113.428917 82.664528,107.739311 C79.268234,101.504707 80.645477,95.813293 86.012451,92.577187 C91.451424,89.297653 97.553444,90.975143 101.271797,97.125023 C106.086555,105.088257 110.644501,113.206718 115.315498,121.256912 C116.767426,123.759224 117.603172,126.412529 117.317398,129.768982z" />
+                            <path
+                                d="M133.804657,143.427597 C135.732193,142.757004 137.314713,141.899094 138.905136,141.884201 C150.879929,141.772064 162.859329,141.668549 174.830765,141.899826 C180.126984,142.002167 184.264786,145.824692 185.183731,150.486847 C186.168640,155.483658 183.739975,160.167755 179.100204,162.438889 C177.374451,163.283646 175.575989,163.335999 173.748077,163.336807 C162.603210,163.341797 151.458176,163.367004 140.313538,163.313446 C134.438675,163.285202 130.633713,160.823975 128.930466,156.162231 C127.260582,151.591736 128.745865,147.485504 133.804657,143.427597z" />
+                        </svg>
+                    </div>
+                    <p class="text-sm font-semibold text-neutral-900 leading-tight">Codex Agent</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="py-20 bg-background-subtle border-y border-neutral-100" id="perbandingan">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 md-reveal">
+                <h2 class="text-3xl font-bold text-neutral-900">Upgrade yang terasa bedanya.</h2>
+                <p class="mt-4 text-neutral-600">Bandingkan akses Free, Go, dan Plus. Hanya paket Plus yang dijual di halaman ini.</p>
+            </div>
+            <!-- Mobile Toggle: Show All Plans -->
+            <div id="cmp-mobile-toggle">
+                <button onclick="showAllPlans()">
+                    <span class="material-symbols-outlined">unfold_more</span>
+                    Lihat perbandingan lengkap
+                </button>
+            </div>
+            <div class="md-reveal cmp-wrap overflow-x-auto">
+                <table class="cmp-table">
+                    <thead>
+                        <tr>
+                            <th class="min-w-[200px]">
+                                <span class="cmp-plan-name">Fitur</span>
+                            </th>
+                            <th class="min-w-[140px]">
+                                <span class="cmp-plan-name">Free</span>
+                            </th>
+                            <th class="min-w-[140px]">
+                                <span class="cmp-plan-name">Go</span>
+                            </th>
+                            <th class="min-w-[170px] cmp-plus"><span class="cmp-badge">Rekomendasi</span><span class="cmp-plan-name" style="color:#000000;">Plus</span>
+                            </th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <!-- Row 1: Akses ChatGPT -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">auto_awesome</span></span>
+                                    <span class="cmp-feat-label">Akses ChatGPT</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas</span></td>
+                            <td><span class="cmp-text-default">Lebih banyak</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Lebih banyak lagi</span></td>
+                        </tr>
+                        <!-- Row 2: Waktu Respons -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">speed</span></span>
+                                    <span class="cmp-feat-label">Waktu Respons</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas pada bandwidth</span></td>
+                            <td><span class="cmp-text-muted">Terbatas pada bandwidth</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Cepat</span></td>
+                        </tr>
+                        <!-- Row 3: Pesan & Upload -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">chat_bubble</span></span>
+                                    <span class="cmp-feat-label">Chat &amp; Upload</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas</span></td>
+                            <td><span class="cmp-text-default">Lebih banyak</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Lebih banyak lagi</span></td>
+                        </tr>
+                        <!-- Row 4: Generate Gambar -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">image</span></span>
+                                    <span class="cmp-feat-label">Generate Gambar</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas &amp; lambat</span></td>
+                            <td><span class="cmp-text-default">Lebih banyak</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Lebih banyak &amp; cepat</span></td>
+                        </tr>
+                        <!-- Row 5: Deep Research -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">manage_search</span></span>
+                                    <span class="cmp-feat-label">Deep Research</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas</span></td>
+                            <td><span class="cmp-text-default">Lebih banyak</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Lebih banyak + mode agen</span></td>
+                        </tr>
+                        <!-- Row 6: Memori & Konteks -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">memory</span></span>
+                                    <span class="cmp-feat-label">Memori &amp; Konteks</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-text-muted">Terbatas</span></td>
+                            <td><span class="cmp-text-default">Lebih panjang</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Lebih banyak</span></td>
+                        </tr>
+                        <!-- Row 7: Model Penalaran -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">psychology</span></span>
+                                    <span class="cmp-feat-label">Model Penalaran</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Tingkat lanjut</span></td>
+                        </tr>
+                        <!-- Row 8: Model GPT -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">neurology</span></span>
+                                    <span class="cmp-feat-label">Model GPT</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus">
+                                <div class="flex flex-wrap gap-1 justify-center">
+                                    <span class="cmp-pill">Astra 6.2</span>
+                                    <span class="cmp-pill">Sol 6.2</span>
+                                    <span class="cmp-pill">Terra 6.1</span>
+                                </div>
+                            </td>
+                        </tr>
+                        <!-- Row 9: Proyek, Tugas & GPT Kustom -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">dashboard_customize</span></span>
+                                    <span class="cmp-feat-label">Proyek, Tugas &amp; GPT Kustom</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus"><span class="cmp-check"><span
+                                        class="material-symbols-outlined text-[16px]">check</span></span></td>
+                        </tr>
+                        <!-- Row 10: Codex Agent & Sora Video -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">smart_toy</span></span>
+                                    <span class="cmp-feat-label">Codex Agent &amp; Sora Video</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus"><span class="cmp-check"><span
+                                        class="material-symbols-outlined text-[16px]">check</span></span></td>
+                        </tr>
+                        <!-- Row 11: Akses Fitur Baru Duluan -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">new_releases</span></span>
+                                    <span class="cmp-feat-label">Akses Fitur Baru Duluan</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus"><span class="cmp-check"><span
+                                        class="material-symbols-outlined text-[16px]">check</span></span></td>
+                        </tr>
+                        <!-- Row 12: Integrasi Aplikasi Lain -->
+                        <tr>
+                            <td>
+                                <div class="flex items-center">
+                                    <span class="cmp-feat-icon"><span
+                                            class="material-symbols-outlined text-neutral-400 text-[16px]">apps</span></span>
+                                    <span class="cmp-feat-label">Integrasi Aplikasi Lain</span>
+                                </div>
+                            </td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td><span class="cmp-dash">&mdash;</span></td>
+                            <td class="cmp-plus"><span class="cmp-text-strong">Tersedia</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="py-20 bg-white" id="cara-kerja">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16 md-reveal">
+                <h2 class="text-3xl font-bold text-neutral-900">Mulai dalam tiga langkah.</h2>
+                <p class="mt-4 text-neutral-600">Cuma 3 langkah, kamu udah bisa pakai ChatGPT Plus.</p>
+            </div>
+
+            <!-- Steps Wrapper -->
+            <div class="relative grid grid-cols-1 md:grid-cols-3 gap-12">
+
+                <!-- Connector Line (Desktop) -->
+
+
+                <!-- Step 1 -->
+                <div class="md-reveal relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="w-24 h-24 rounded-2xl bg-white border-2 border-neutral-200/60 shadow-soft ring-1 ring-neutral-100 flex items-center justify-center mb-6 group-hover:border-primary group-hover:ring-primary/20 transition-all">
+
+                        <span
+                            class="material-symbols-outlined text-4xl text-neutral-700 group-hover:text-primary transition-colors">shopping_cart</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-neutral-900 mb-2">1. Order &amp; Bayar</h3>
+                    <p class="text-neutral-500 text-sm max-w-xs">
+                        Klik tombol beli dan hubungi kami via WhatsApp. Proses cepat dan gampang.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="md-reveal relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="w-24 h-24 rounded-2xl bg-white border-2 border-neutral-200/60 shadow-soft ring-1 ring-neutral-100 flex items-center justify-center mb-6 group-hover:border-primary group-hover:ring-primary/20 transition-all">
+
+                        <span
+                            class="material-symbols-outlined text-4xl text-neutral-700 group-hover:text-primary transition-colors">mail</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-neutral-900 mb-2">2. Terima Akun</h3>
+                    <p class="text-neutral-500 text-sm max-w-xs">
+                        Detail akun dikirim via WhatsApp dalam 5–10 menit setelah pembayaran terkonfirmasi.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="md-reveal relative z-10 flex flex-col items-center text-center group">
+                    <div
+                        class="w-24 h-24 rounded-2xl bg-white border-2 border-neutral-200/60 shadow-soft ring-1 ring-neutral-100 flex items-center justify-center mb-6 group-hover:border-primary group-hover:ring-primary/20 transition-all">
+
+                        <span
+                            class="material-symbols-outlined text-4xl text-neutral-700 group-hover:text-primary transition-colors">send</span>
+                    </div>
+                    <h3 class="text-lg font-bold text-neutral-900 mb-2">3. Langsung Gas!</h3>
+                    <p class="text-neutral-500 text-sm max-w-xs">
+                        Login dengan akun dari kami, cek akses Plus, dan mulai gunakan fitur-fiturnya.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="pricing-section" id="pricing">
+        <div class="section-heading"><h2>Satu paket. Banyak kemungkinan.</h2><p>Semua yang kamu butuhkan untuk mulai bekerja lebih baik.</p></div>
+        <div class="pricing-card">
+            <div class="pricing-summary"><span class="plan-label">Untuk kebutuhan personal</span><h3>ChatGPT Plus</h3><p>Teman berpikir untuk setiap hari.</p><div class="price"><span class="price-currency">Rp</span><strong>80.000</strong><span>/ bulan</span></div><a class="button button-primary" href="https://wa.me/6283157566300?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20yang%20Rp80.000%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayaran%20dan%20ketentuan%20garansinya%3F" target="_blank" rel="noopener noreferrer">Beli ChatGPT Plus <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span></a><p class="pricing-small">Akun privat dari kami. Masa aktif 1 bulan.</p></div>
+            <div class="pricing-features"><h4>Termasuk dalam paket</h4><ul><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Astra 6.2, Sol 6.2 &amp; Terra 6.1</li><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Lebih banyak pesan dan unggahan</li><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Pembuatan gambar lebih cepat</li><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Memori percakapan yang diperluas</li><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Deep Research, proyek &amp; GPT kustom</li><li><span class="material-symbols-outlined" aria-hidden="true">check</span>Bantuan kami via WhatsApp</li></ul><p class="pricing-small">Pembayaran via QRIS, GoPay, atau ShopeePay.<br>Fitur dan batas pemakaian mengikuti ketentuan penyedia.</p></div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+<section class="py-20 bg-white" id="faq"><div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8"><h2 class="text-3xl font-bold text-center text-neutral-900 mb-12 md-reveal">Pertanyaan? Ini jawabannya.</h2><div class="space-y-4 md-stagger"><details class="md-reveal group bg-white rounded-xl shadow-sm border border-neutral-200 md-elevate"><summary class="flex justify-between gap-4 items-center cursor-pointer list-none p-6"><span class="text-neutral-900 font-semibold">Ini akun private atau share bareng orang lain?</span><span class="chevron-icon"><span class="material-symbols-outlined">expand_more</span></span></summary><div class="faq-content text-neutral-600 px-6 pb-6 text-sm leading-relaxed">Ini akun <strong>100% PRIVATE</strong> khusus buat kamu. Gak ada sharing dengan orang lain sama sekali. Setelah beli, akun langsung jadi milik kamu sepenuhnya dan bisa dipakai kapan aja tanpa gangguan.</div></details><details class="md-reveal group bg-white rounded-xl shadow-sm border border-neutral-200 md-elevate"><summary class="flex justify-between gap-4 items-center cursor-pointer list-none p-6"><span class="text-neutral-900 font-semibold">Berapa lama dikirimnya setelah bayar?</span><span class="chevron-icon"><span class="material-symbols-outlined">expand_more</span></span></summary><div class="faq-content text-neutral-600 px-6 pb-6 text-sm leading-relaxed">Akun akan dikirim ke WhatsApp kamu dalam waktu <strong>5-10 menit</strong> setelah pembayaran terkonfirmasi oleh kami.</div></details><details class="md-reveal group bg-white rounded-xl shadow-sm border border-neutral-200 md-elevate"><summary class="flex justify-between gap-4 items-center cursor-pointer list-none p-6"><span class="text-neutral-900 font-semibold">Gimana kalau akunnya tiba-tiba error atau ga bisa login?</span><span class="chevron-icon"><span class="material-symbols-outlined">expand_more</span></span></summary><div class="faq-content text-neutral-600 px-6 pb-6 text-sm leading-relaxed">Untuk informasi dan ketentuan garansi, silakan <strong>konfirmasi kepada kami melalui WhatsApp</strong>. Jika akun bermasalah atau tidak bisa login, hubungi kami melalui WhatsApp agar dapat kami bantu cek.</div></details><details class="md-reveal group bg-white rounded-xl shadow-sm border border-neutral-200 md-elevate"><summary class="flex justify-between gap-4 items-center cursor-pointer list-none p-6"><span class="text-neutral-900 font-semibold">Model apa saja yang tersedia?</span><span class="chevron-icon"><span class="material-symbols-outlined">expand_more</span></span></summary><div class="faq-content text-neutral-600 px-6 pb-6 text-sm leading-relaxed">Pilihan modelnya adalah <strong>Astra 6.2, Sol 6.2, dan Terra 6.1</strong>. Untuk informasi ketersediaan dan batas pemakaian, silakan konfirmasi kepada kami melalui WhatsApp.</div></details><details class="md-reveal group bg-white rounded-xl shadow-sm border border-neutral-200 md-elevate"><summary class="flex justify-between gap-4 items-center cursor-pointer list-none p-6"><span class="text-neutral-900 font-semibold">Bisa order untuk beberapa bulan sekaligus?</span><span class="chevron-icon"><span class="material-symbols-outlined">expand_more</span></span></summary><div class="faq-content text-neutral-600 px-6 pb-6 text-sm leading-relaxed">Untuk saat ini <strong>hanya bisa order 1 bulan</strong>. Setelah masa aktif habis, kamu bisa perpanjang lagi dengan hubungi kami.</div></details></div></div></section>
+<section class="py-20 bg-background-subtle" id="syarat-ketentuan"><div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8"><div class="md-reveal text-center mb-12"><h2 class="text-3xl font-bold text-neutral-900">Syarat &amp; Ketentuan</h2><p class="mt-4 text-neutral-600">Baca dulu sebelum membeli paket ChatGPT Plus.</p></div><div class="space-y-6 md-stagger"><div class="md-reveal md-elevate bg-neutral-50 border border-neutral-200 rounded-2xl p-6 flex gap-5"><div class="shrink-0 w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center"><span class="material-symbols-outlined text-neutral-600">verified_user</span></div><div><h3 class="text-lg font-bold text-neutral-900 mb-1">1. Order Hanya 1 Bulan</h3><p class="text-neutral-600 text-sm leading-relaxed">Pembelian <strong>hanya bisa untuk 1 bulan</strong>, tidak bisa order beberapa bulan sekaligus.</p></div></div><div class="md-reveal md-elevate bg-neutral-50 border border-neutral-200 rounded-2xl p-6 flex gap-5"><div class="shrink-0 w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center"><span class="material-symbols-outlined text-neutral-600">verified_user</span></div><div><h3 class="text-lg font-bold text-neutral-900 mb-1">2. Login Dengan Akun dari kami</h3><p class="text-neutral-600 text-sm leading-relaxed">Wajib <strong>login menggunakan akun yang diberikan oleh kami</strong>. Tidak bisa pakai akun pribadi.</p></div></div><div class="md-reveal md-elevate bg-neutral-50 border border-neutral-200 rounded-2xl p-6 flex gap-5"><div class="shrink-0 w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center"><span class="material-symbols-outlined text-neutral-600">verified_user</span></div><div><h3 class="text-lg font-bold text-neutral-900 mb-1">3. Jangan Ubah Setting Berlangganan</h3><p class="text-neutral-600 text-sm leading-relaxed"><strong>Dilarang keras</strong> otak-atik bagian setting/payment/subscription. Pelanggaran = akun dinonaktifkan tanpa refund.</p></div></div><div class="md-reveal md-elevate bg-neutral-50 border border-neutral-200 rounded-2xl p-6 flex gap-5"><div class="shrink-0 w-12 h-12 rounded-full bg-neutral-100 flex items-center justify-center"><span class="material-symbols-outlined text-neutral-600">verified_user</span></div><div><h3 class="text-lg font-bold text-neutral-900 mb-1">4. Dilarang Share atau Jual Akun</h3><p class="text-neutral-600 text-sm leading-relaxed"><strong>Dilarang keras</strong> jual atau share email & password ke orang lain. Pelanggaran = akun suspended permanent.</p></div></div></div><p class="mt-6 text-xs text-neutral-500">Dengan melakukan pembayaran, kamu dianggap telah membaca, memahami, dan menyetujui syarat &amp; ketentuan ini.</p></div></section>
+    </main>
+    <!-- Floating WhatsApp Button -->
+    <a aria-label="Hubungi kami via WhatsApp"
+        class="contact-float fixed bottom-6 right-6 z-50 flex items-center justify-center w-14 h-14 bg-black rounded-full shadow-lg hover:shadow-xl md-btn group"
+        href="https://wa.me/6283157566300?text=Halo%2C%20saya%20mau%20beli%20ChatGPT%20Plus%20yang%20Rp80.000%2Fbulan.%20Bisa%20minta%20info%20cara%20pembayaran%20dan%20ketentuan%20garansinya%3F"
+        target="_blank" rel="noopener noreferrer"
+        >
+        <svg class="w-8 h-8 text-white fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
