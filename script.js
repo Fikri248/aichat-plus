@@ -1,3 +1,25 @@
+// Chat / Work preview switch. The composer remains decorative, not a live chat.
+const modeSwitch = document.querySelector('.mockup-mode-switch');
+const modeButtons = [...modeSwitch.querySelectorAll('[data-mode]')];
+function setMockupMode(button) {
+    const work = button.dataset.mode === 'work';
+    modeSwitch.classList.toggle('is-work', work);
+    document.getElementById('mockup-mode-content').classList.toggle('is-work', work);
+    modeButtons.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
+    document.getElementById('mockup-greeting').textContent = work ? 'Apa yang harus kita kerjakan?' : 'Apa yang bisa saya bantu?';
+    document.querySelector('.mockup-placeholder').textContent = work ? 'Bekerja dengan ChatGPT' : 'Tanyakan apa saja';
+}
+modeButtons.forEach((button, index) => {
+    button.addEventListener('click', () => setMockupMode(button));
+    button.addEventListener('keydown', event => {
+        if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
+        event.preventDefault();
+        const next = event.key === 'Home' ? 0 : event.key === 'End' ? modeButtons.length - 1 : (index + 1) % modeButtons.length;
+        modeButtons[next].focus();
+        setMockupMode(modeButtons[next]);
+    });
+});
+
 // Page navigation, FAQ, comparison, and preview model selection.
 document.querySelectorAll('#faq details').forEach(detail => {
     detail.addEventListener('toggle', () => {

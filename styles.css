@@ -48,9 +48,64 @@ h1, h2, h3 { text-wrap: balance; }
 .product-section > div { max-width: 1160px; }
 .product-demo { max-width: 940px; margin-bottom: 112px; }
 .product-demo > div:first-child { border-radius: 14px; border-color: #dedede; box-shadow: 0 2px 5px rgba(0,0,0,.02), 0 24px 64px -24px rgba(0,0,0,.12); }
-#mockup-dropdown { border-radius: 10px; box-shadow: 0 12px 36px rgba(0,0,0,.1); }
+.mockup-frame { overflow: visible; }
+.mockup-sidebar { display: flex; flex-direction: column; justify-content: space-between; align-items: center; flex: 0 0 60px; padding: 6px 6px 16px; background: #f8f8f8; border-radius: 14px 0 0 14px; }
+.mockup-sidebar-top, .mockup-sidebar-bottom { display: flex; flex-direction: column; align-items: center; }
+.mockup-sidebar-top { gap: 12px; }
+.mockup-sidebar-icon { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 14px; color: #929292; }
+.mockup-sidebar-icon.is-active { background: #ebebeb; color: #0a0a0a; }
+.mockup-sidebar svg { width: 25px; height: 25px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.mockup-sidebar-divider { width: 32px; height: 1px; background: #dedede; margin: -4px 0; }
+.mockup-sidebar-bottom { gap: 22px; padding-top: 32px; }
+.mockup-sidebar-status svg { width: 34px; height: 34px; stroke-width: 2.2; }
+.mockup-sidebar-avatar { display: flex; align-items: center; justify-content: center; width: 34px; height: 34px; color: #000; }
+.mockup-sidebar-avatar svg { width: 34px; height: 34px; stroke-width: 1.9; }
+@media (max-width: 767px) { .mockup-sidebar { display: none; } }
+.mockup-model-picker { position: relative; flex-shrink: 0; }
+#mockup-trigger { font-size: 13px; font-weight: 500; }
+#mockup-dropdown { top: auto; bottom: calc(100% + 12px); left: auto; right: -48px; width: min(288px, calc(100vw - 96px)); max-width: none; border-radius: 10px; box-shadow: 0 12px 36px rgba(0,0,0,.1); }
+.mockup-mode-switch { margin-top: 24px !important; }
 #mockup-dropdown .mockup-option:focus-visible { outline-offset: -3px; }
-#mockup-greeting { font-size: clamp(22px, 3vw, 30px) !important; font-weight: 500; letter-spacing: -.04em; }
+#mockup-greeting { font-size: clamp(22px, 3vw, 30px) !important; font-weight: 500; letter-spacing: -.04em; margin: 0 0 28px; }
+.mockup-mode-switch { position: relative; isolation: isolate; display: flex; width: 232px; max-width: calc(100% - 32px); margin: 0 auto 12px; padding: 3px; border-radius: 999px; background: #f5f5f5; }
+.mockup-mode-switch button { position: relative; flex: 1; min-height: 38px; border-radius: 999px; font-size: 14px; color: #737373; transition: color .25s ease; }
+.mockup-mode-switch button[aria-pressed='true'] { color: #171717; }
+.mockup-mode-indicator { position: absolute; z-index: -1; top: 2px; bottom: 2px; left: 2px; width: calc(50% - 2px); background: #fff; border: 1px solid #e5e5e5; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.06); transition: transform .32s cubic-bezier(.2,.8,.2,1); }
+.mockup-mode-switch.is-work .mockup-mode-indicator { transform: translateX(100%); }
+.mockup-mode-content { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px 24px 36px; }
+.mockup-composer-wrap { width: 100%; max-width: 672px; }
+.mockup-composer { display: flex; align-items: center; gap: 12px; padding: 14px 16px; border: 1px solid #e5e5e5; border-radius: 18px; background: #f5f5f5; transition: background .3s ease, box-shadow .3s ease; }
+.mockup-placeholder { flex: 1; min-width: 0; font-size: 14px; color: #929292; }
+.mockup-composer-actions { display: contents; }
+.mockup-composer-actions > .material-symbols-outlined { font-size: 22px; color: #737373; }
+.mockup-composer-actions > .material-symbols-outlined:first-child { order: -1; }
+.mockup-mic { width: 22px; height: 22px; flex-shrink: 0; fill: none; stroke: #000; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.mockup-action-spacer { display: none; }
+.mockup-send { display: flex; align-items: center; justify-content: center; width: 32px; height: 32px; flex-shrink: 0; border-radius: 50%; background: #2865be; color: #fff; }
+.mockup-send svg { width: 16px; height: 16px; fill: currentColor; }
+.mockup-work-tools { display: none; }
+.mockup-mode-content.is-work .mockup-composer { display: flex; flex-direction: column; align-items: stretch; gap: 40px; background: #fff; border-radius: 24px; padding: 18px 20px; box-shadow: 0 6px 24px rgba(0,0,0,.05); }
+.mockup-mode-content.is-work .mockup-composer-actions { display: flex; align-items: center; gap: 14px; }
+.mockup-mode-content.is-work .mockup-action-spacer { display: block; flex: 1; }
+.mockup-mode-content.is-work .mockup-work-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin: 0 14px; padding: 14px 16px; border-radius: 0 0 18px 18px; background: #f5f5f5; color: #737373; font-size: 11px; }
+.mockup-work-tools > span { display: inline-flex; align-items: center; gap: 5px; }
+.mockup-work-tools .material-symbols-outlined { font-size: 17px; }
+.mockup-project-icon, .mockup-file-icon, .mockup-plugin-icon, .mockup-desktop-icon { width: 17px; height: 17px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.mockup-desktop-tool { margin-left: auto; }
+@media (max-width: 767px) {
+    .mockup-mode-switch { width: 200px; margin-bottom: 0; }
+    .mockup-composer { flex-direction: column; align-items: stretch; gap: 24px; }
+    .mockup-composer-actions { display: flex; align-items: center; gap: 10px; }
+    .mockup-action-spacer { display: block; flex: 1; }
+    .mockup-mode-content.is-work .mockup-composer-actions { gap: 10px; }
+    #mockup-trigger { padding-inline: 4px; font-size: 12px; }
+    .mockup-mode-switch button { min-height: 34px; font-size: 13px; }
+    .mockup-mode-content { padding: 24px 16px 28px; }
+    #mockup-greeting { font-size: 22px !important; margin-bottom: 22px; }
+    .mockup-mode-content.is-work .mockup-composer { gap: 30px; padding: 16px; }
+    .mockup-mode-content.is-work .mockup-work-tools { gap: 12px; margin-inline: 8px; padding: 12px 10px; }
+    .mockup-work-tools .mockup-desktop-tool { display: none; }
+}
 #fitur { margin-bottom: 40px; }
 #fitur h2, .section-heading h2, #perbandingan h2, #cara-kerja h2, #faq h2, #syarat-ketentuan h2 { font-size: clamp(27px, 3vw, 36px); letter-spacing: -.04em; line-height: 1.2; font-weight: 600; }
 #fitur p, .section-heading p { font-size: 15px; line-height: 1.7; color: var(--muted); }
