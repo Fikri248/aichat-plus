@@ -197,6 +197,25 @@
                             </button>
                             <div id="mockup-dropdown" inert aria-hidden="true" role="group" aria-label="Pilihan model"
                                 class="absolute w-72 max-w-[calc(100vw-5rem)] bg-white rounded-2xl shadow-[0_8px_40px_rgba(0,0,0,0.12)] border border-neutral-200/80 z-50 py-2 overflow-hidden transition-all duration-300 ease-in-out origin-bottom-right opacity-0 scale-95 pointer-events-none">
+                            <div class="mockup-thinking is-boosted">
+                                <div class="mockup-thinking-heading">
+                                    <svg class="mockup-thinking-bolt" viewBox="0 0 24 24" aria-hidden="true"><path d="m13.5 2-9 12h6l-1 8 10-13h-7z"/></svg>
+                                    <div class="mockup-thinking-copy">
+                                        <label id="mockup-thinking-label" for="mockup-thinking-range">Sangat Tinggi</label>
+                                        <button type="button" id="mockup-thinking-model-toggle" aria-expanded="false" aria-controls="mockup-model-options"><span id="mockup-thinking-model">Astra 6.2</span><span aria-hidden="true"> ›</span></button>
+                                    </div>
+                                    <button type="button" class="mockup-thinking-reset" aria-label="Reset level Thinking ke Standar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9a8 8 0 1 1 0 6M4 3v6h6"/></svg></button>
+                                </div>
+                                <div class="mockup-thinking-slider">
+                                    <div class="mockup-thinking-track" aria-hidden="true">
+                                        <span class="mockup-thinking-fill"></span>
+                                        <span class="mockup-thinking-stops"><i></i><i></i><i></i><i></i></span>
+                                        <span class="mockup-thinking-particles"></span>
+                                    </div>
+                                    <input id="mockup-thinking-range" type="range" min="0" max="3" step="1" value="3" aria-label="Level Thinking" aria-valuetext="Sangat Tinggi">
+                                </div>
+                            </div>
+                                <div id="mockup-model-options" hidden>
                                 <div class="px-4 py-2.5 text-[13px] font-medium text-neutral-400">ChatGPT Plus</div>
                                 <button type="button" class="mockup-option w-full text-left flex items-center justify-between px-4 py-3 hover:bg-neutral-50 cursor-pointer transition-colors" data-value="Astra 6.2" aria-pressed="true" onclick="selectMockupModel(this)">
                                     <span class="min-w-0 pr-3"><span class="block text-[14px] font-semibold text-neutral-900">Astra 6.2</span><span class="block text-[12px] text-neutral-500 leading-relaxed mt-0.5">Untuk analisis mendalam dan riset.</span></span>
@@ -210,6 +229,7 @@
                                     <span class="min-w-0 pr-3"><span class="block text-[14px] font-semibold text-neutral-900">Terra 6.1</span><span class="block text-[12px] text-neutral-500 leading-relaxed mt-0.5">Untuk menulis dan mengembangkan ide.</span></span>
                                     <span class="mockup-check material-symbols-outlined text-neutral-900 text-[20px] transition-opacity duration-200 opacity-0" aria-hidden="true">check</span>
                                 </button>
+                                </div>
                             </div>
                         </div>
                                         <svg class="mockup-mic" viewBox="0 0 24 24" aria-hidden="true"><rect x="7.8" y="1.8" width="8.4" height="13.2" rx="4.2"/><path d="M4 13.8a8.4 8.4 0 0 0 16 0M12 19.6v3"/></svg>

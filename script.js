@@ -20,6 +20,31 @@ modeButtons.forEach((button, index) => {
     });
 });
 
+// Decorative Thinking levels shared by Chat and Work.
+const thinkingCard = document.querySelector('.mockup-thinking');
+const thinkingRange = document.getElementById('mockup-thinking-range');
+const thinkingLevels = ['Rendah', 'Standar', 'Tinggi', 'Sangat Tinggi'];
+function updateThinkingLevel() {
+    const level = Number(thinkingRange.value);
+    document.getElementById('mockup-thinking-label').textContent = thinkingLevels[level];
+    thinkingRange.setAttribute('aria-valuetext', thinkingLevels[level]);
+    thinkingCard.classList.toggle('is-boosted', level === 3);
+    thinkingCard.querySelector('.mockup-thinking-fill').style.width = `${level / 3 * 100}%`;
+}
+const thinkingModelToggle = document.getElementById('mockup-thinking-model-toggle');
+const modelOptionsPanel = document.getElementById('mockup-model-options');
+thinkingModelToggle.addEventListener('click', () => {
+    const expanded = thinkingModelToggle.getAttribute('aria-expanded') !== 'true';
+    thinkingModelToggle.setAttribute('aria-expanded', String(expanded));
+    modelOptionsPanel.hidden = !expanded;
+});
+thinkingRange.addEventListener('input', updateThinkingLevel);
+document.querySelector('.mockup-thinking-reset').addEventListener('click', () => {
+    thinkingRange.value = '1';
+    updateThinkingLevel();
+});
+updateThinkingLevel();
+
 // Page navigation, FAQ, comparison, and preview model selection.
 document.querySelectorAll('#faq details').forEach(detail => {
     detail.addEventListener('toggle', () => {
@@ -101,6 +126,10 @@ function setMockupDropdown(open) {
     mockupTrigger.setAttribute('aria-expanded', String(open));
     mockupDropdown.setAttribute('aria-hidden', String(!open));
     mockupDropdown.inert = !open;
+    if (!open) {
+        thinkingModelToggle.setAttribute('aria-expanded', 'false');
+        modelOptionsPanel.hidden = true;
+    }
     mockupDropdown.classList.toggle('opacity-0', !open);
     mockupDropdown.classList.toggle('scale-95', !open);
     mockupDropdown.classList.toggle('pointer-events-none', !open);
@@ -125,6 +154,7 @@ function updateMockupModel(option, distance = 4, delay = 150) {
     text.style.transform = reducedMotion ? '' : `translateY(-${distance}px)`;
     modelTextTimer = setTimeout(() => {
         text.textContent = option.dataset.value;
+        document.getElementById('mockup-thinking-model').textContent = option.dataset.value;
         text.style.transform = reducedMotion ? '' : `translateY(${distance}px)`;
         requestAnimationFrame(() => {
             text.style.opacity = '1';
